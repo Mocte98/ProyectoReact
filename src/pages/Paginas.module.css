@@ -1,0 +1,139 @@
+.pagina {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.titulo {
+  font-size: 1.6rem;
+  overflow-wrap: anywhere;
+}
+
+.subtitulo {
+  font-size: 1.15rem;
+}
+
+.seccion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: var(--color-superficie);
+  padding: 1.25rem;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.descripcion {
+  white-space: pre-wrap;
+}
+
+.textoSuave {
+  color: var(--color-texto-suave);
+  font-style: italic;
+}
+
+.datos {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.datos dt {
+  font-size: 0.85rem;
+  color: var(--color-texto-suave);
+}
+
+.datos dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.hecha {
+  color: var(--color-exito);
+}
+
+.pendiente {
+  color: var(--color-media);
+}
+
+.acciones {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.enlace {
+  align-self: flex-start;
+  color: var(--color-primario);
+  font-weight: 600;
+}
+
+.mensaje {
+  color: var(--color-exito);
+  font-weight: 600;
+  min-height: 1.5em;
+}
+
+.botonPrimario,
+.botonPeligro,
+.botonSecundario {
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transicion), color var(--transicion), transform var(--transicion);
+}
+
+.botonPrimario:active,
+.botonPeligro:active,
+.botonSecundario:active {
+  transform: scale(0.97);
+}
+
+.botonPrimario {
+  border: none;
+  background: var(--color-primario);
+  color: #fff;
+}
+
+.botonPrimario:hover {
+  background: var(--color-primario-hover);
+}
+
+.botonPeligro {
+  border: 1px solid var(--color-peligro);
+  background: var(--color-superficie);
+  color: var(--color-peligro);
+}
+
+.botonPeligro:hover {
+  background: var(--color-peligro);
+  color: #fff;
+}
+
+.botonSecundario {
+  align-self: flex-end;
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto-suave);
+}
+
+.botonSecundario:hover {
+  border-color: var(--color-peligro);
+  color: var(--color-peligro);
+}

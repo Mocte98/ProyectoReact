@@ -1,0 +1,72 @@
+/* Estilos globales mínimos: variables de color, reset y accesibilidad.
+   Los estilos de cada componente viven en su propio archivo .module.css */
+
+:root {
+  /* Paleta de colores (ver docs/PALETA.md): todas las combinaciones pasan WCAG AA */
+  --color-fondo: #BCEEFF;
+  --color-superficie: #ffffff;
+  --color-texto: #1f2937;
+  --color-texto-suave: #4b5563;
+  --color-borde: #d1d5db;
+  --color-primario: #7c3aed;
+  --color-primario-hover: #5b21b6;
+  --color-primario-suave: #ede9fe;
+  --color-peligro: #b91c1c;
+  --color-peligro-suave: #fee2e2;
+  --color-exito: #15803d;
+  --color-exito-suave: #dcfce7;
+  --color-alta: #b91c1c;
+  --color-media: #a16207;
+  --color-baja: #15803d;
+  --color-foco: #c2410c;
+  --radio: 12px;
+  --sombra: 0 1px 3px rgb(0 0 0 / 0.08), 0 4px 12px rgb(0 0 0 / 0.05);
+  --transicion: 200ms ease;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Contorno de foco bien visible para quien navega con teclado */
+:focus-visible {
+  outline: 3px solid var(--color-foco);
+  outline-offset: 2px;
+}
+
+/* Respeta a quien pidió menos movimiento en su sistema operativo */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

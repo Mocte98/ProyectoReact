@@ -1,0 +1,81 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+main.contenedor {
+  flex: 1;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+main.contenedor:focus {
+  outline: none;
+}
+
+.encabezado {
+  background: var(--color-primario);
+  color: #fff;
+  box-shadow: var(--sombra);
+}
+
+.encabezado .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.marca {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.resumen {
+  font-size: 0.95rem;
+  background: rgb(0 0 0 / 0.15);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+}
+
+.pie {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--color-texto-suave);
+}
+
+/* Enlace "Saltar al contenido": oculto hasta que recibe foco con Tab */
+.saltar {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  background: var(--color-superficie);
+  color: var(--color-primario);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radio);
+  font-weight: 600;
+  z-index: 10;
+  transition: top var(--transicion);
+}
+
+.saltar:focus {
+  top: 1rem;
+}
+
+/* Dentro del banner morado el contorno de foco es blanco para que se vea */
+.encabezado :focus-visible {
+  outline-color: #fff;
+}

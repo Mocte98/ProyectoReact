@@ -1,0 +1,32 @@
+.etiqueta {
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+
+.alta {
+  color: var(--color-alta);
+  background: var(--color-peligro-suave);
+}
+
+.media {
+  color: var(--color-media);
+  background: #fef9c3;
+}
+
+.baja {
+  color: var(--color-baja);
+  background: var(--color-exito-suave);
+}
+
+.oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
